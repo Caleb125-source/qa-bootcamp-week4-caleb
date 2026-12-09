@@ -5,6 +5,7 @@ import static org.hamcrest.Matchers.*;
 
 import java.util.ArrayList;
 import java.util.List;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 public class LegacyToolshopApiTest {
@@ -39,6 +40,8 @@ public class LegacyToolshopApiTest {
             .body("id", equalTo(productId));
     }
 
+    @Disabled("Hard-codes total = 12 (live total is 55+) and duplicates "
+            + "ToolshopApiTest.productListReturnsOkAndAtLeastOneProduct. To be deleted.")
     @Test
     void productCount() throws Exception {
         Thread.sleep(3000);
